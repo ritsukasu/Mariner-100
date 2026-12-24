@@ -1,0 +1,38 @@
+{
+  "name": "mariner-100",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A concept dive watch you take apart by scrolling",
+  "author": "Ryan Valencia (https://github.com/ritsukasu)",
+  "homepage": "https://ritsukasu.github.io/mariner-100/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ritsukasu/mariner-100.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "vite build --mode single",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/syne": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "animejs": "^5.1.0",
+    "lenis": "^1.3.32",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
