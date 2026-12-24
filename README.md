@@ -2,7 +2,7 @@
 
 A concept dive watch you take apart by scrolling. I modeled it in Blender and built the site with React Three Fiber.
 
-**[Live site](https://ritsukasu.github.io/mariner-100/)**
+**[Live site](https://ritsukasu.github.io/Mariner-100/)**
 
 ![Mariner 100 with an emerald bezel and steel bracelet](docs/preview.jpg)
 
